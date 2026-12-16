@@ -38,10 +38,10 @@ M01 · Project setup
   Concepts · Virtual environments, routing, Pytest
   Acceptance criteria · Start the app in a fresh environment. GET /health returns 200 and a test confirms the response.
 M02 · Task CRUD
-- [ ] 02. Create and read tasks in memory
+- [x] 02. Create and read tasks in memory
   Concepts · POST, GET, resource IDs
   Acceptance criteria · Create two tasks with distinct IDs and 201 responses. Retrieve each by ID and list both.
-- [ ] 03. Update and delete tasks
+- [x] 03. Update and delete tasks
   Concepts · PATCH, DELETE, HTTP errors
   Acceptance criteria · Change one field without losing others. Delete the task with 204 and confirm a later read returns 404.
 M03 · Request validation
